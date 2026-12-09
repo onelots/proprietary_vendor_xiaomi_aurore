@@ -1,0 +1,2 @@
+radio/*.img filter=lfs diff=lfs merge=lfs -text
+proprietary/odm/etc/camera/unet.serialized.bin filter=lfs diff=lfs merge=lfs -text

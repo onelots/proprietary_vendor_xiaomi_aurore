@@ -1,0 +1,101 @@
+{
+    "SENSORNAME_ROLEID_MAP":[
+        {
+            "sensorName": "aurora_semco_LYT900_wide",
+            "roleID": 0
+        },
+        {
+            "sensorName": "aurora_semco_LYT900_p24c512x_wide_eeprom",
+            "roleID": 0
+        },
+        {
+            "sensorName": "aurora_semco_LYT900_ak7316_wide_actuator",
+            "roleID": 0
+        },
+        {
+            "sensorName": "aurora_wide_bu24631_ois_i",
+            "roleID": 0
+        },
+        {
+            "sensorName": "aurora_semco_LYT900_ak7316_wide_aperture",
+            "roleID": 0
+        },
+        {
+            "sensorName": "aurora_sunny_imx06a_wide_ii",
+            "roleID": 0
+        },
+        {
+            "sensorName": "aurora_sunny_imx06a_p24c512x_wide_ii_eeprom",
+            "roleID": 0
+        },
+        {
+            "sensorName": "aurora_semco_imx06a_ak7316_wide_ii_actuator",
+            "roleID": 0
+        },
+        {
+            "sensorName": "aurora_wide_s10_ois_ii",
+            "roleID": 0
+        },
+        {
+            "sensorName": "aurora_semco_imx06a_ak7316_wide_ii_aperture",
+            "roleID": 0
+        },
+        {
+            "sensorName": "aurora_ofilm_ov32b40_front",
+            "roleID":1
+        },
+        {
+            "sensorName": "aurora_ofilm_ov32b40_p24c64e_front_eeprom",
+            "roleID":1
+        },
+        {
+            "sensorName": "aurora_semco_imx858_ultra",
+            "roleID": 21
+        },
+        {
+            "sensorName": "aurora_semco_imx858_p24c128f_ultra_eeprom",
+            "roleID": 21
+        },
+        {
+            "sensorName": "aurora_semco_imx858_ak7316_ultra_actuator",
+            "roleID": 21
+        },
+        {
+            "sensorName": "aurora_ofilm_imx858_tele3x",
+            "roleID": 20
+        },
+        {
+            "sensorName": "aurora_ofilm_imx858_gt24p128f_tele3x_eeprom",
+            "roleID": 20
+        },
+        {
+            "sensorName": "aurora_ofilm_imx858_gt9764v_tele3x_actuator",
+            "roleID": 20
+        },
+        {
+            "sensorName": "aurora_tele3x_bu24618_ois",
+            "roleID": 20
+        },
+        {
+            "sensorName": "aurora_semco_imx858_tele5x",
+            "roleID": 23
+        },
+        {
+            "sensorName": "aurora_semco_imx858_sem1217s_tele5x_eeprom",
+            "roleID": 23
+        },
+        {
+            "sensorName": "aurora_tele5x_sem1217s_ois",
+            "roleID": 23
+        },
+        {
+            "sensorName": "aurora_semco_imx858_sem1217s_tele5x_actuator",
+            "roleID": 23
+        }
+    ],
+
+    "TOMBSTONE_FUNCTION":{
+        "isEnable": true,
+        "fileNumber": 20
+    }
+}
