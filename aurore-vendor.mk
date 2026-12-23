@@ -1928,3 +1928,13 @@ PRODUCT_PACKAGES += \
     vendor.xiaomi.hardware.otrpagent@2.0-service \
     vsimd \
     xiaomi_ir_test
+
+PRODUCT_PACKAGES += \
+    vendor_lib_rfsa_adsp_libCalculator_skel_so \
+    vendor_lib_rfsa_adsp_libSnpeHtpV75Skel_so \
+    vendor_lib64_camera_aon_front_1_pb \
+    vendor_lib64_camera_bitmlconfig_bin \
+    vendor_lib64_libSNPE_so \
+    vendor_lib64_libcamxexternalformatutils_so \
+    vendor_lib64_rfs_dsp_libbitml_nsp_75na_skel_so \
+    vendor_lib64_rfs_dsp_libqsegnetengine_dsp_skel_so
