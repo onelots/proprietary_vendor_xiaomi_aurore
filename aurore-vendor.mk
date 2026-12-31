@@ -15,10 +15,10 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/aurore/proprietary/odm/etc/acdbdata/Forte/Forte_acdb_cal.acdb:$(TARGET_COPY_OUT_ODM)/etc/acdbdata/Forte/Forte_acdb_cal.acdb \
     vendor/xiaomi/aurore/proprietary/odm/etc/acdbdata/Forte/Forte_workspaceFileXml.qwsp:$(TARGET_COPY_OUT_ODM)/etc/acdbdata/Forte/Forte_workspaceFileXml.qwsp \
     vendor/xiaomi/aurore/proprietary/odm/etc/acdbdata/Mi/Ext_fixed.eai:$(TARGET_COPY_OUT_ODM)/etc/acdbdata/Mi/Ext_fixed.eai \
-    vendor/xiaomi/aurore/proprietary/odm/etc/acdbdata/Mi/Mi_acdb_cal.acdb:$(TARGET_COPY_OUT_ODM)/etc/acdbdata/Mi/Mi_acdb_cal.acdb \
-    vendor/xiaomi/aurore/proprietary/odm/etc/acdbdata/Mi/Mi_workspaceFileXml.qwsp:$(TARGET_COPY_OUT_ODM)/etc/acdbdata/Mi/Mi_workspaceFileXml.qwsp \
     vendor/xiaomi/aurore/proprietary/odm/etc/acdbdata/Mi/model_eai_int8_8650_3blocks_00924000_xjm.eai:$(TARGET_COPY_OUT_ODM)/etc/acdbdata/Mi/model_eai_int8_8650_3blocks_00924000_xjm.eai \
     vendor/xiaomi/aurore/proprietary/odm/etc/acdbdata/Mi/testsig84k_eai_enpu4_int8_8bit.eai:$(TARGET_COPY_OUT_ODM)/etc/acdbdata/Mi/testsig84k_eai_enpu4_int8_8bit.eai \
+    vendor/xiaomi/aurore/proprietary/odm/etc/acdbdata/Mi_acdb_cal.acdb:$(TARGET_COPY_OUT_ODM)/etc/acdbdata/Mi_acdb_cal.acdb \
+    vendor/xiaomi/aurore/proprietary/odm/etc/acdbdata/Mi_workspaceFileXml.qwsp:$(TARGET_COPY_OUT_ODM)/etc/acdbdata/Mi_workspaceFileXml.qwsp \
     vendor/xiaomi/aurore/proprietary/odm/etc/audio-test-config:$(TARGET_COPY_OUT_ODM)/etc/audio-test-config \
     vendor/xiaomi/aurore/proprietary/odm/etc/audio/RES1K.wav:$(TARGET_COPY_OUT_ODM)/etc/audio/RES1K.wav \
     vendor/xiaomi/aurore/proprietary/odm/etc/audio/bottom_spk.wav:$(TARGET_COPY_OUT_ODM)/etc/audio/bottom_spk.wav \
@@ -42,7 +42,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/aurore/proprietary/odm/etc/audio/rcv_seal_arithmetic.wav:$(TARGET_COPY_OUT_ODM)/etc/audio/rcv_seal_arithmetic.wav \
     vendor/xiaomi/aurore/proprietary/odm/etc/audio/sku_pineapple/mixer_paths_overlay_static.xml:$(TARGET_COPY_OUT_ODM)/etc/audio/sku_pineapple/mixer_paths_overlay_static.xml \
     vendor/xiaomi/aurore/proprietary/odm/etc/audio/sku_pineapple/mixer_paths_pineapple_mtp.xml:$(TARGET_COPY_OUT_ODM)/etc/audio/sku_pineapple/mixer_paths_pineapple_mtp.xml \
-    vendor/xiaomi/aurore/proprietary/odm/etc/audio/sku_pineapple/resourcemanager_pineapple_mtp.xml:$(TARGET_COPY_OUT_ODM)/etc/audio/sku_pineapple/resourcemanager_pineapple_mtp.xml \
     vendor/xiaomi/aurore/proprietary/odm/etc/audio/spk.wav:$(TARGET_COPY_OUT_ODM)/etc/audio/spk.wav \
     vendor/xiaomi/aurore/proprietary/odm/etc/audio/test.wav:$(TARGET_COPY_OUT_ODM)/etc/audio/test.wav \
     vendor/xiaomi/aurore/proprietary/odm/etc/audio/top_spk.wav:$(TARGET_COPY_OUT_ODM)/etc/audio/top_spk.wav \
@@ -1087,6 +1086,7 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/aurore/proprietary/odm/etc/ozosdk.license:$(TARGET_COPY_OUT_ODM)/etc/ozosdk.license \
     vendor/xiaomi/aurore/proprietary/odm/etc/powerhint.xml:$(TARGET_COPY_OUT_ODM)/etc/powerhint.xml \
     vendor/xiaomi/aurore/proprietary/odm/etc/qega/QEGA_Config.txt:$(TARGET_COPY_OUT_ODM)/etc/qega/QEGA_Config.txt \
+    vendor/xiaomi/aurore/proprietary/odm/etc/resourcemanager.xml:$(TARGET_COPY_OUT_ODM)/etc/resourcemanager.xml \
     vendor/xiaomi/aurore/proprietary/odm/etc/sems/4LS_M4M-3.1.5.1_iPass_araRules_for_GooglePlay_Wallet_1.0.txt:$(TARGET_COPY_OUT_ODM)/etc/sems/4LS_M4M-3.1.5.1_iPass_araRules_for_GooglePlay_Wallet_1.0.txt \
     vendor/xiaomi/aurore/proprietary/odm/etc/sensors/config/ak991x_dri_0.json:$(TARGET_COPY_OUT_ODM)/etc/sensors/config/ak991x_dri_0.json \
     vendor/xiaomi/aurore/proprietary/odm/etc/sensors/config/json.lst:$(TARGET_COPY_OUT_ODM)/etc/sensors/config/json.lst \
